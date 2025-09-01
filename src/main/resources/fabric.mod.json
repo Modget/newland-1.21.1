@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "newland",
+	"version": "${version}",
+	"name": "newland",
+	"description": "New Land focuses on bringing new mobs, vegetation and features to Medieval Minecraft.",
+	"authors": [
+		"Modge"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/Modget/newland-1.21.1",
+		"issues": "https://github.com/Modget/newland-1.21.1/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/newland/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"modge.newland.Newland"
+		],
+		"client": [
+			"modge.newland.NewlandClient"
+		],
+		"fabric-datagen": [
+			"modge.newland.NewlandDataGenerator"
+		]
+	},
+	"mixins": [
+		"newland.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"smartbrainlib": ">=1.16.0",
+		"yet_another_config_lib_v3": ">=${yacl_version}",
+		"geckolib": ">=4.7.7"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
